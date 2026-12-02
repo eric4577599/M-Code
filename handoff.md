@@ -7,6 +7,7 @@
 - 做了 T-20261202-16:每日工作日誌規則寫進 `CLAUDE.md`「每日工作日誌」節。**之後每個有做事的工作天,收工前寫 `M-Agent/docs/inbox/日誌-M-Code-YYYYMMDD.md`。**
 - 夜班回報在 `M-Agent/docs/inbox/夜班回報-M-Code.md`。
 - 程式、上線、門檻都沒動。主線狀態與 Next Step 仍以下面 11-15 節為準(等 Eric 的 QR 貼標資料與真實 verifier 數字)。
+- **更正下面 11-15 節的一句**:QR 的 MOD 逐模組取樣(commit `0730da8`)寫「尚未上線」,12-02 比對線上與 repo 的 `demo/imgproc.js` 雜湊相同,已上線;真機仍未驗。
 - 現況現查:`git log origin/main..HEAD --oneline`、`git status --short`。
 
 ## Current Task
