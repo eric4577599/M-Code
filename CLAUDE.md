@@ -92,6 +92,10 @@ npm run build       # tsc → dist/(demo 依賴,必跑)
 
 狀態列 ctx 超過 70% 時:停下新工作 → 寫/更新 `handoff.md`(Next Step 逐字寫清空後的後續命令)→ 執行 `python3 "/Volumes/G70Pro/cusor pool/M-Agent/clear_seat.py" request M-Code` 通知 M-Agent,由它用 osascript 送 `/clear` → 清空後讀 handoff 的 Next Step 接著做。不依賴 auto-compact。細節見 `M-Agent/docs/rule20261029-context-70.md`。
 
+### 每日工作日誌(2026-12-02 Eric 定,T-20261202-16)
+
+當天有做事就寫 `M-Agent/docs/inbox/日誌-M-Code-YYYYMMDD.md`(沒做事不寫):逐條附可回查識別(commit、工單編號、報告檔名),每條標【工作】或【私人】,不確定標【工作】並加註「待 Eric 確認歸類」;結論與未完成事項各一行。不寫帳密、金鑰、價格明細、客戶機敏內容。只寫日誌檔,不直接寫 D-Mine(MS 巡檢彙整),不必另行通知 Eric。全文見 `M-Agent/docs/rule20261202-daily-log-dmine.md`。
+
 ### 已知的坑
 
 - `dist/` 在 `.gitignore` 內但 demo 執行期依賴它 → **改完 `src/` 沒 `npm run build`,demo 頁會空白或 import 失敗**;部署端 `git pull` 後也要重跑 build。
