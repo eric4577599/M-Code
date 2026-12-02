@@ -1,6 +1,13 @@
 # Handoff — M-Code(瓦楞箱條碼 / QR 品質檢驗核心庫)
 
-> 最後更新:2026-11-15
+> 最後更新:2026-12-02
+
+## 2026-12-02 夜班(只做了規則落地,主線沒動)
+
+- 做了 T-20261202-16:每日工作日誌規則寫進 `CLAUDE.md`「每日工作日誌」節。**之後每個有做事的工作天,收工前寫 `M-Agent/docs/inbox/日誌-M-Code-YYYYMMDD.md`。**
+- 夜班回報在 `M-Agent/docs/inbox/夜班回報-M-Code.md`。
+- 程式、上線、門檻都沒動。主線狀態與 Next Step 仍以下面 11-15 節為準(等 Eric 的 QR 貼標資料與真實 verifier 數字)。
+- 現況現查:`git log origin/main..HEAD --oneline`、`git status --short`。
 
 ## Current Task
 
