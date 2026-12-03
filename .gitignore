@@ -2,3 +2,6 @@ node_modules/
 dist/
 *.tsbuildinfo
 .DS_Store
+
+# 座位間交辦與內部規則通知,不進版控(repo 為公開;2026-12-03 Eric 定)
+docs/inbox/
